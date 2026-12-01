@@ -1,0 +1,42 @@
+{
+  "id": "dungeon",
+  "name": "地下城冒险",
+  "description": "单人洞穴跑团。安全随机掷骰，只揭示当前场景，沿剧本出口移动，并给出可点选项。存档由主站代管。",
+  "version": "0.1.0",
+  "runtime": "node",
+  "entry": "server.mjs",
+  "state": true,
+  "tools": [
+    {
+      "name": "roll_dice",
+      "description": "用安全随机掷骰，并返回骰子卡片。notation 如 1d20、2d6+1。优势或劣势只用于一颗骰子，参数 mode 填 advantage 或 disadvantage。",
+      "card": "dice"
+    },
+    {
+      "name": "get_scene",
+      "description": "只返回一个场景：玩家看得见的描述、线索、出口和检定。scene 必须是存档里的当前场景，不要拿它预览还没走到的房间。"
+    },
+    {
+      "name": "move_to_scene",
+      "description": "从当前场景沿剧本写明的出口走到相邻场景。没有这条出口就拒绝，并且不返回目的地的内容。"
+    },
+    {
+      "name": "lookup_rule",
+      "description": "按关键词查阅地下城冒险的规则条目，例如检定、优势、攻击、伤害、休息。每次最多返回三条。"
+    },
+    {
+      "name": "show_scene",
+      "description": "显示该场景在 assets 里的预制图片。没有对应文件就不返回图片。",
+      "card": "image"
+    },
+    {
+      "name": "show_choices",
+      "description": "把一组可点选项交给用户。用户仍可自己打字。label 是按钮文字，value 是点下去发出的那句话；不写 value 就发 label。",
+      "card": "choice"
+    },
+    {
+      "name": "create_character",
+      "description": "创建一名一级冒险者，给出生命、六项属性、护甲、背包和起始场景。不写盘。请把返回的 state 整份交给主站存档。"
+    }
+  ]
+}

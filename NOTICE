@@ -1,0 +1,46 @@
+# 署名与改动说明
+
+## 剧本
+
+本仓库 materials/scenes.json 改写自：
+
+CAS-2: Rise of the Blood Olms
+文字：Yochai Gal
+编辑：Derek B.
+原作页面：https://cairnrpg.com/adventures/first-party/cas-2/
+原文许可：Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+官网写明 “Text is CC-BY-SA 4.0”。封面与地图为 Ari-Matti Toivonen，排版与鲁萨尔画像为 Adam Hensley。该页把 CC-BY-SA 标在文字上，没有把同一句话写给这些图。本仓库不收录那些图。
+
+本次改写（materials/scenes.json）同样以 CC-BY-SA 4.0 发布。改动如下：
+
+- 译成简体中文，并按单人、口头主持改写了句子，不是逐句对照。
+- 拆成 12 个场景：c1 营地、c2 蓝口、c3 嘶嘶的石室、c4 沙地窄廊、c5 绳梯洞、c6 臭烘烘的石室、c7 倒挂树、c8 彩壁画的暖室、c9 滴水的泥室、c10a 泥墙、c10b 圆室、c11 井底。对应原文 C1、C2、C3、C4、C5、C6、C7、C8、C9、C10a、C10b、C11。
+- 原文多处只写出通道的一端。本改写补了两条双向出口，方便工具判断能不能走：沙地窄廊的西口接绳梯洞的东口；嘶嘶的石室的北口接彩壁画暖室的南口。其余出口都按原文写出的方向。
+- 原文用另一套规则里的体力伤害。这里改成「地下城冒险」的生命值：原文的伤害骰大小保留，改成对生命值造成伤害，并写成「掷一颗 6 面骰子」这种话。
+- 为单人主持补了目标点数（多在 10 到 15）。原文没有这些 20 面骰子的目标点数。
+- 生物的生命值沿用原文印刷的数字。原文的 STR / DEX / WIL 不按同一把尺子换算；场景里的护甲和攻击加值是为这套规则另写的。
+- 删去了需要主持人另备天气总表的部分，开场只保留「掷一个 6 面骰子，1 到 3 天气更坏，4 到 6 按玩家希望的来」。
+- 面向玩家的场景标题不用会提前说破的名字。主持人才看的段落标了「不要朗读」。
+
+## 规则
+
+materials/rules.json 只摘了常用的几条，并改写成简体中文大白话：属性调整值、检定、豁免、攻击、优势与劣势、伤害与治疗、重击、生命归零、休息、战斗一轮、光照。删去了职业、法术、怪物全书和大部分专长。
+
+This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+除上面这句许可证要求的署名外，不另加 Wizards of the Coast 的其他署名。站上和给玩家的话只叫「地下城冒险」。
+
+## 图片
+
+assets/scenes/ 下 12 张 PNG 是本仓库画的色块占位，随代码以 MIT 发布。它们不是原书封面、地图或人物图。
+
+还缺、且本仓库故意没有放进来的图：
+
+- 原书封面（Ari-Matti Toivonen）
+- 洞窟地图（Ari-Matti Toivonen）
+- 鲁萨尔画像（Adam Hensley）
+- 十二个场景都没有原书画面
+
+官方页面只把 CC-BY-SA 4.0 写在文字上。作者后来在一篇评论里说这些图也是 CC-BY-SA，但本仓库没有拿到可以单独分发的图像文件，所以不用来路不明或从版式里裁下来的图。
