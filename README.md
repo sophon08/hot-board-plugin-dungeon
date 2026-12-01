@@ -43,7 +43,7 @@ plugin.json            清单
 server.mjs             Node 入口
 materials/scenes.json  12 个场景，CC-BY-SA 4.0
 materials/rules.json   规则条目，CC-BY 4.0
-assets/scenes/*.png    原创占位图
+assets/scenes/*.png    原创场景插画
 test/selftest.mjs      本地自测
 LICENSE / NOTICE       署名、原作链接、改动说明
 ```
@@ -102,7 +102,7 @@ LICENSE / NOTICE       署名、原作链接、改动说明
 
 ### show_scene
 
-参数 `scene`。图片必须已经在 `assets/` 里。现在的十二张都是原创色块占位，不是原书插图。没有文件就不会编一张，也不要另找图。
+参数 `scene`。图片必须已经在 `assets/` 里。现在的十二张是为本插件新画的原创插画，不是原书插图。没有文件就不会编一张，也不要另找图。
 
 ### show_choices
 
@@ -167,7 +167,7 @@ LICENSE / NOTICE       署名、原作链接、改动说明
 
 ## 图片
 
-`assets/scenes/c1.png` 到 `c11.png`（含 `c10a.png`、`c10b.png`）是原创色块，用来让 `show_scene` 有卡片可回。原书封面、地图、鲁萨尔画像和各场景的正式画面都没有放进来，原因见 NOTICE。
+`assets/scenes/c1.png` 到 `c11.png`（含 `c10a.png`、`c10b.png`）这十二张是为本插件新画的原创插画，不是原书封面、地图或人物图。`show_scene` 仍只返回 `assets/` 里的预制图。不收录原书图的原因见 NOTICE。
 
 ## 本地自测
 
@@ -235,4 +235,4 @@ flags 怎么记：
 
 ## 许可
 
-见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。场景文字是 CC-BY-SA 4.0 的改写，规则条目按 CC-BY 4.0 署名，代码和占位图是 MIT。
+见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。场景文字是 CC-BY-SA 4.0 的改写，规则条目按 CC-BY 4.0 署名，代码和原创场景插画是 MIT。

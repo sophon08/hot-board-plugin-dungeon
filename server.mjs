@@ -237,7 +237,7 @@ function showScene(args) {
   if (!scene) return { isError: true, text: "没有这个场景。新游戏从 c1 开始，之后只显示存档里的 scene。" };
   const asset = assetPath(scene.asset);
   if (!asset) return { isError: true, text: `【${scene.title}】还没有放进 assets 的图片，不能现画，也不要另找来路不明的图。` };
-  return { text: `${scene.title}\n图片 ${asset}。这是预制的占位图。`, card: { type: "image", asset, alt: scene.alt } };
+  return { text: `${scene.title}\n图片 ${asset}。这是预制的原创插画。`, card: { type: "image", asset, alt: scene.alt } };
 }
 
 const CHOICE_OPTIONS = 6;
